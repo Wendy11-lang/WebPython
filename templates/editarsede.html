@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title%} Sedes - Editar {% endblock%} 
+
+{% block content %}
+<br>
+<h2> Editar la sede</h2>
+<form action="/editarsede/{{ sede[0] }}" method="post">
+
+  <label for="codsede">Codigo de la Sede: </label><br>
+  <input type="number" id="codsede" name="codsede" value="{{ sede[0] }}"><br><br>
+
+  <label for="descripcion">Descripcion Sede:</label><br>
+  <input type="text" id="descripcion" name="descripcion" value="{{ sede[1] }}"><br><br>
+
+   <label for="direccion">Direccion Sede:</label><br>
+  <input type="text" id="direccion" name="direccion" value="{{ sede[2] }}"><br><br>
+
+  <label for="idciudad">ID Ciudad:</label><br>
+  <input type="number" id="idciudad" name="idciudad" value="{{ sede[3] }}"><br><br>
+
+  <input type="submit" value="Actualizar Sede">
+</form> 
+<br>
+<div class="espaciofooter"> </div>
+{% endblock%}

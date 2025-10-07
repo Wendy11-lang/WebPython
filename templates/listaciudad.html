@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %} Lista de Ciudades {% endblock %}
+
+{% block content %}
+<br>
+<h2>Lista de Ciudades</h2>
+
+<!-- 🔔 Mensajes Flash (éxito o error) -->
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="alert alert-{{ category }}" style="padding:10px; margin-bottom:10px;">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<br>
+<a href="{{ url_for('ciudad') }}" class="btn btn-info btn-sm">Crear Ciudad</a>
+<br><br>
+
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID Ciudad</th>
+      <th>Descripción</th>
+      <th colspan="2">Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for c in ciudad %}
+    <tr>
+      <td>{{ c[0] }}</td>
+      <td>{{ c[1] }}</td>
+      <td>
+        <a href="{{ url_for('eliminar_ciudad', id_ciudad=c[0]) }}"
+           class="btn btn-danger btn-sm"
+           onclick="return confirm('¿Deseas eliminar esta ciudad?')">
+           Eliminar
+        </a>
+      </td>
+      <td>
+        <a href="{{ url_for('editar_ciudad', id_ciudad=c[0]) }}"
+           class="btn btn-success btn-sm">
+           Editar
+        </a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<div>
+  <a href="/">Regresar al Inicio</a>
+</div>
+{% endblock %}

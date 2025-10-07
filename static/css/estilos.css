@@ -1,0 +1,72 @@
+.fusion-logo{
+    background-color: rgb(56, 144, 222);
+    height: 100px;
+    padding: 20px; 
+   
+}
+h1{
+    color: #93a5ef;
+    font-size: 24px;
+    text-align: center;
+}
+.espaciomenu{
+    height: 100px;
+}
+.espaciofooter{
+    height: 50px;
+}
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 80%;
+}
+td, th {
+  border: 1px solid #b781f1;
+  padding: 8px;
+  text-align: center;
+}
+tr:nth-child(even){background-color: #f2f2f2;}
+tr:hover {background-color: #ddd;}
+th {
+  padding-top: 12px;
+  padding-bottom: 20px;
+  text-align: center;
+  background-color: #304571;
+  color: white;
+}
+h1 {
+  color: blue;
+  font-size: 24px;
+  text-align: center;
+}
+p {
+  color: gray;
+  font-size: 16px;
+  line-height: 1.5;
+}   
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+a {
+  color: green;
+  text-decoration: none;
+}
+.fusion-logo {
+  background-color: rgb(0, 38, 71);
+  height: 110px;
+  padding: 20px;
+}
+.fusion-standard-logo {
+  width: 250px;
+  height: 70px;
+}
+.espaciomenu {
+    height: 5px;
+}
+.espaciofooter {
+    height: 80px;
+}
+.espaciobotones {
+    height: 30px;
+}
